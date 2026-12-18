@@ -1,0 +1,488 @@
+[
+ {
+  "category": "Electronics",
+  "name": "Wireless Headphones",
+  "slug": "wireless-headphones",
+  "icon": "1f3a7",
+  "price": 2499,
+  "old_price": 3499,
+  "brand": "SoundMax",
+  "sku": "EL-1001",
+  "rating": 4.4,
+  "stock": 25,
+  "image": "wireless-headphones.png",
+  "short": "Bluetooth 5.0 over-ear headphones with 30-hour battery life.",
+  "description": "Enjoy rich, deep bass and crystal-clear vocals with these over-ear wireless headphones. Soft memory-foam ear cushions keep you comfortable through long study or work sessions, and the built-in microphone lets you take calls hands-free.",
+  "features": [
+   "Bluetooth 5.0 with stable 10 m range",
+   "30-hour playtime on a single charge",
+   "Built-in microphone for calls",
+   "Foldable design with soft ear cushions"
+  ],
+  "specs": {
+   "Driver Size": "40 mm",
+   "Charging": "USB Type-C, 2 hours",
+   "Weight": "250 g",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Electronics",
+  "name": "Smart Watch",
+  "slug": "smart-watch",
+  "icon": "231a",
+  "price": 3999,
+  "old_price": 5999,
+  "brand": "FitPulse",
+  "sku": "EL-1002",
+  "rating": 4.2,
+  "stock": 18,
+  "image": "smart-watch.png",
+  "short": "Fitness band with heart-rate, sleep and step tracking.",
+  "description": "Track your health and stay connected with a bright 1.69-inch display. Monitor heart rate, sleep and steps, get call and message alerts, and choose from over 100 sports modes.",
+  "features": [
+   "1.69\" full-touch HD display",
+   "24/7 heart-rate and SpO2 monitoring",
+   "IP68 water resistance",
+   "7-day battery life"
+  ],
+  "specs": {
+   "Display": "1.69 inch TFT",
+   "Battery": "250 mAh",
+   "Compatibility": "Android and iOS",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Electronics",
+  "name": "Bluetooth Speaker",
+  "slug": "bluetooth-speaker",
+  "icon": "1f50a",
+  "price": 1799,
+  "old_price": 2499,
+  "brand": "BassBox",
+  "sku": "EL-1003",
+  "rating": 4.3,
+  "stock": 32,
+  "image": "bluetooth-speaker.png",
+  "short": "Portable waterproof speaker with deep bass.",
+  "description": "Take your music anywhere with this compact, splash-proof speaker. Dual drivers and a passive radiator deliver powerful bass, and two speakers can be paired for stereo sound.",
+  "features": [
+   "20 W output with deep bass",
+   "IPX7 waterproof",
+   "12-hour playtime",
+   "Pair two speakers for stereo"
+  ],
+  "specs": {
+   "Output Power": "20 W",
+   "Bluetooth": "5.2",
+   "Charging": "USB Type-C",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Electronics",
+  "name": "Power Bank 20000mAh",
+  "slug": "power-bank-20000",
+  "icon": "1f50b",
+  "price": 1499,
+  "old_price": 2199,
+  "brand": "ChargeUp",
+  "sku": "EL-1004",
+  "rating": 4.5,
+  "stock": 40,
+  "image": "power-bank-20000.png",
+  "short": "Fast-charging power bank with dual USB ports.",
+  "description": "Never run out of battery on the go. This 20000 mAh power bank charges two devices at once and supports 22.5 W fast charging, with multiple safety protections built in.",
+  "features": [
+   "20000 mAh high capacity",
+   "22.5 W fast charging",
+   "Dual USB-A plus one Type-C port",
+   "Over-charge and short-circuit protection"
+  ],
+  "specs": {
+   "Capacity": "20000 mAh",
+   "Input": "Type-C 18 W",
+   "Weight": "430 g",
+   "Warranty": "6 months"
+  }
+ },
+ {
+  "category": "Fashion",
+  "name": "Running Shoes",
+  "slug": "running-shoes",
+  "icon": "1f45f",
+  "price": 1899,
+  "old_price": 2799,
+  "brand": "StrideX",
+  "sku": "FA-2001",
+  "rating": 4.3,
+  "stock": 30,
+  "image": "running-shoes.png",
+  "short": "Lightweight, breathable mesh sports shoes.",
+  "description": "Built for daily runs and gym sessions, these shoes combine a breathable mesh upper with a cushioned sole that absorbs impact. The anti-skid outsole gives you a firm grip on wet and dry surfaces.",
+  "features": [
+   "Breathable mesh upper",
+   "Cushioned EVA midsole",
+   "Anti-skid rubber outsole",
+   "Lightweight at just 280 g per shoe"
+  ],
+  "specs": {
+   "Material": "Mesh and rubber",
+   "Sizes": "UK 6 to 11",
+   "Closure": "Lace-up",
+   "Care": "Wipe with damp cloth"
+  }
+ },
+ {
+  "category": "Fashion",
+  "name": "Casual Backpack",
+  "slug": "casual-backpack",
+  "icon": "1f392",
+  "price": 1299,
+  "old_price": 1899,
+  "brand": "UrbanPack",
+  "sku": "FA-2002",
+  "rating": 4.4,
+  "stock": 22,
+  "image": "casual-backpack.png",
+  "short": "25L water-resistant backpack for college and travel.",
+  "description": "A roomy everyday backpack with a padded laptop compartment that fits up to 15.6-inch laptops. Water-resistant fabric and reinforced stitching make it ready for daily commutes and weekend trips.",
+  "features": [
+   "25 litre capacity",
+   "Padded laptop compartment up to 15.6\"",
+   "Water-resistant fabric",
+   "Adjustable cushioned shoulder straps"
+  ],
+  "specs": {
+   "Capacity": "25 L",
+   "Material": "Polyester",
+   "Compartments": "3 main plus 2 side pockets",
+   "Warranty": "6 months"
+  }
+ },
+ {
+  "category": "Fashion",
+  "name": "Cotton T-Shirt",
+  "slug": "cotton-tshirt",
+  "icon": "1f455",
+  "price": 599,
+  "old_price": 999,
+  "brand": "ComfyWear",
+  "sku": "FA-2003",
+  "rating": 4.1,
+  "stock": 60,
+  "image": "cotton-tshirt.png",
+  "short": "Soft 100% cotton round-neck t-shirt.",
+  "description": "A wardrobe essential made from soft, breathable 100% combed cotton. The regular fit and round neck suit everything from casual outings to lounging at home.",
+  "features": [
+   "100% combed cotton",
+   "Regular fit, round neck",
+   "Pre-shrunk fabric",
+   "Machine washable"
+  ],
+  "specs": {
+   "Fabric": "Cotton, 180 GSM",
+   "Sizes": "S, M, L, XL",
+   "Fit": "Regular",
+   "Care": "Machine wash cold"
+  }
+ },
+ {
+  "category": "Fashion",
+  "name": "Sunglasses",
+  "slug": "sunglasses",
+  "icon": "1f576",
+  "price": 899,
+  "old_price": 1499,
+  "brand": "ShadeCo",
+  "sku": "FA-2004",
+  "rating": 4.0,
+  "stock": 45,
+  "image": "sunglasses.png",
+  "short": "UV400 protected polarised sunglasses.",
+  "description": "Protect your eyes in style. Polarised lenses cut glare and block 100% of UVA and UVB rays, while the lightweight frame stays comfortable all day.",
+  "features": [
+   "UV400 polarised lenses",
+   "Lightweight durable frame",
+   "Scratch-resistant coating",
+   "Includes case and cleaning cloth"
+  ],
+  "specs": {
+   "Lens": "Polarised polycarbonate",
+   "Frame": "TR90",
+   "Width": "140 mm",
+   "Warranty": "3 months"
+  }
+ },
+ {
+  "category": "Home & Kitchen",
+  "name": "Coffee Maker",
+  "slug": "coffee-maker",
+  "icon": "2615",
+  "price": 2999,
+  "old_price": 4299,
+  "brand": "BrewMate",
+  "sku": "HK-3001",
+  "rating": 4.4,
+  "stock": 15,
+  "image": "coffee-maker.png",
+  "short": "Brews up to 6 cups in minutes.",
+  "description": "Start your morning with fresh, hot coffee at the press of a button. The 750 ml glass carafe brews up to 6 cups, and the keep-warm plate holds the temperature after brewing.",
+  "features": [
+   "750 ml glass carafe, 6 cups",
+   "Reusable mesh filter",
+   "Keep-warm function",
+   "Auto shut-off for safety"
+  ],
+  "specs": {
+   "Power": "800 W",
+   "Capacity": "750 ml",
+   "Voltage": "220-240 V",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Home & Kitchen",
+  "name": "LED Desk Lamp",
+  "slug": "led-desk-lamp",
+  "icon": "1f4a1",
+  "price": 799,
+  "old_price": 1299,
+  "brand": "BrightEdge",
+  "sku": "HK-3002",
+  "rating": 4.5,
+  "stock": 50,
+  "image": "led-desk-lamp.png",
+  "short": "Dimmable lamp with USB charging port.",
+  "description": "A flexible, eye-friendly desk lamp with three colour modes and five brightness levels. The built-in USB port charges your phone while you study or work.",
+  "features": [
+   "3 colour temperatures, 5 brightness levels",
+   "Flexible gooseneck arm",
+   "USB charging port",
+   "Flicker-free eye care light"
+  ],
+  "specs": {
+   "Power": "10 W LED",
+   "Input": "5 V adapter",
+   "Lifespan": "25,000 hours",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Home & Kitchen",
+  "name": "Non-stick Cookware Set",
+  "slug": "nonstick-cookware-set",
+  "icon": "1f373",
+  "price": 2199,
+  "old_price": 3299,
+  "brand": "ChefLine",
+  "sku": "HK-3003",
+  "rating": 4.2,
+  "stock": 20,
+  "image": "nonstick-cookware-set.png",
+  "short": "3-piece non-stick pan and pot set.",
+  "description": "Cook with less oil and clean up in seconds. This 3-piece set includes a frying pan, a kadai and a saucepan, all with a durable non-stick coating and cool-touch handles.",
+  "features": [
+   "3-piece set: frying pan, kadai, saucepan",
+   "Durable non-stick coating",
+   "Heat-resistant cool-touch handles",
+   "Works on gas and induction"
+  ],
+  "specs": {
+   "Material": "Aluminium",
+   "Pieces": "3",
+   "Cooktop": "Gas and induction",
+   "Warranty": "1 year"
+  }
+ },
+ {
+  "category": "Home & Kitchen",
+  "name": "Water Bottle 1L",
+  "slug": "water-bottle-1l",
+  "icon": "1f376",
+  "price": 399,
+  "old_price": 699,
+  "brand": "HydroKeep",
+  "sku": "HK-3004",
+  "rating": 4.3,
+  "stock": 80,
+  "image": "water-bottle-1l.png",
+  "short": "Insulated stainless steel bottle, keeps drinks cold for 12 hours.",
+  "description": "Stay hydrated all day with this double-wall vacuum insulated bottle. It keeps drinks cold for 12 hours or hot for 6, and the leak-proof lid is safe to carry in your bag.",
+  "features": [
+   "Double-wall vacuum insulation",
+   "Cold 12 hours, hot 6 hours",
+   "Leak-proof lid",
+   "BPA-free food-grade steel"
+  ],
+  "specs": {
+   "Capacity": "1 litre",
+   "Material": "Stainless steel 304",
+   "Weight": "380 g",
+   "Care": "Hand wash"
+  }
+ },
+ {
+  "category": "Books & Stationery",
+  "name": "Notebook Set (3 pcs)",
+  "slug": "notebook-set",
+  "icon": "1f4d3",
+  "price": 349,
+  "old_price": 499,
+  "brand": "PaperCraft",
+  "sku": "BS-4001",
+  "rating": 4.2,
+  "stock": 70,
+  "image": "notebook-set.png",
+  "short": "Ruled notebooks with a hard cover.",
+  "description": "A pack of three A5 ruled notebooks with sturdy hard covers and smooth 70 GSM paper that resists ink bleed. Ideal for class notes, journaling or office work.",
+  "features": [
+   "Pack of 3 notebooks",
+   "160 pages each, ruled",
+   "70 GSM smooth paper",
+   "Durable hard cover"
+  ],
+  "specs": {
+   "Size": "A5 (148 x 210 mm)",
+   "Pages": "160 per book",
+   "Binding": "Stitched",
+   "Ruling": "Single line"
+  }
+ },
+ {
+  "category": "Books & Stationery",
+  "name": "Gel Pen Pack (10 pcs)",
+  "slug": "gel-pen-pack",
+  "icon": "1f58a",
+  "price": 199,
+  "old_price": 299,
+  "brand": "InkFlow",
+  "sku": "BS-4002",
+  "rating": 4.1,
+  "stock": 90,
+  "image": "gel-pen-pack.png",
+  "short": "Smooth-writing gel pens in assorted colours.",
+  "description": "Write smoothly with these quick-drying gel pens. The 0.5 mm tip gives fine, consistent lines, and the pack of ten comes in assorted colours for notes and creative work.",
+  "features": [
+   "Pack of 10 assorted colours",
+   "0.5 mm fine tip",
+   "Quick-drying ink",
+   "Comfortable rubber grip"
+  ],
+  "specs": {
+   "Tip Size": "0.5 mm",
+   "Pieces": "10",
+   "Ink Type": "Gel",
+   "Refillable": "Yes"
+  }
+ },
+ {
+  "category": "Books & Stationery",
+  "name": "Learn React Programming Book",
+  "slug": "learn-react-book",
+  "icon": "1f4d8",
+  "price": 749,
+  "old_price": 999,
+  "brand": "CodePress",
+  "sku": "BS-4003",
+  "rating": 4.6,
+  "stock": 35,
+  "image": "learn-react-book.png",
+  "short": "Beginner-friendly guide to React components, hooks and state.",
+  "description": "A practical guide that teaches React step by step. Learn components, props, state, hooks and routing by building real projects, including a product catalogue and shopping cart.",
+  "features": [
+   "Covers components, props and state",
+   "Hooks: useState, useEffect, useReducer",
+   "Includes 5 hands-on projects",
+   "Beginner friendly"
+  ],
+  "specs": {
+   "Pages": "320",
+   "Language": "English",
+   "Format": "Paperback",
+   "Edition": "2nd"
+  }
+ },
+ {
+  "category": "Sports & Fitness",
+  "name": "Yoga Mat",
+  "slug": "yoga-mat",
+  "icon": "1f9d8",
+  "price": 999,
+  "old_price": 1499,
+  "brand": "ZenFit",
+  "sku": "SF-5001",
+  "rating": 4.4,
+  "stock": 40,
+  "image": "yoga-mat.png",
+  "short": "Non-slip 6 mm thick exercise mat.",
+  "description": "A thick, cushioned yoga mat that protects your joints on hard floors. The textured surface prevents slipping, and the lightweight foam rolls up easily with the included carry strap.",
+  "features": [
+   "6 mm cushioned thickness",
+   "Non-slip textured surface",
+   "Easy to clean and lightweight",
+   "Includes carry strap"
+  ],
+  "specs": {
+   "Size": "183 x 61 cm",
+   "Thickness": "6 mm",
+   "Material": "TPE",
+   "Weight": "900 g"
+  }
+ },
+ {
+  "category": "Sports & Fitness",
+  "name": "Dumbbell Set 10kg",
+  "slug": "dumbbell-set-10kg",
+  "icon": "1f3cb",
+  "price": 1599,
+  "old_price": 2399,
+  "brand": "IronCore",
+  "sku": "SF-5002",
+  "rating": 4.5,
+  "stock": 18,
+  "image": "dumbbell-set-10kg.png",
+  "short": "Adjustable dumbbell pair for home workouts.",
+  "description": "Build strength at home with this adjustable dumbbell pair. Add or remove plates to change the weight, and the anti-slip grip keeps your hands secure during every rep.",
+  "features": [
+   "Total weight 10 kg, adjustable",
+   "Anti-slip knurled grip",
+   "Rust-resistant coating",
+   "Secure collar locks"
+  ],
+  "specs": {
+   "Total Weight": "10 kg",
+   "Material": "Cast iron",
+   "Handle Length": "35 cm",
+   "Warranty": "6 months"
+  }
+ },
+ {
+  "category": "Sports & Fitness",
+  "name": "Football",
+  "slug": "football",
+  "icon": "26bd",
+  "price": 699,
+  "old_price": 999,
+  "brand": "GoalPro",
+  "sku": "SF-5003",
+  "rating": 4.2,
+  "stock": 55,
+  "image": "football.png",
+  "short": "Size 5 match-quality football.",
+  "description": "A durable size 5 football with machine-stitched panels and a butyl bladder for good air retention. Suitable for training, school matches and casual games on grass or turf.",
+  "features": [
+   "Official size 5",
+   "Machine-stitched panels",
+   "Butyl bladder for air retention",
+   "Suitable for grass and turf"
+  ],
+  "specs": {
+   "Size": "5",
+   "Weight": "430 g",
+   "Material": "PU leather",
+   "Warranty": "3 months"
+  }
+ }
+]
